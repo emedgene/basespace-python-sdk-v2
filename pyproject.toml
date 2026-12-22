@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "bssh_sdk_2"
-version = "1.2.4"
+version = "1.2.6"
 description = ""
 authors = ["Emedgene <emedgene@illumina.com>"]
 readme = "README.md"
@@ -11,7 +11,7 @@ packages = [
 
 [tool.poetry.dependencies]
 python = "^3.10"
-certifi = "^2024.8.30"
+certifi = ">=2026.10.18"
 six = "^1.12.0"
 python-dateutil = "^2.9.0.post0"
 urllib3 = "^2.6.0"
